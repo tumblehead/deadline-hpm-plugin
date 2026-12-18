@@ -25,7 +25,7 @@ HPM_LATEST_TTL_SECONDS = 6 * 60 * 60
 # The hpm this plugin release is tested against, used when neither HpmVersion
 # nor HPM_VERSION is set. package-env (the [scripts.task] mechanism this plugin
 # runs the task through) needs hpm >= 0.22.2.
-DEFAULT_HPM_VERSION = 'v0.44.0'
+DEFAULT_HPM_VERSION = 'v0.49.0'
 
 def GetDeadlinePlugin():
     return HPMPlugin()
@@ -142,8 +142,8 @@ def _parse_env_lines(text):
     return pairs
 
 def _normalize_tag(target):
-    """An hpm version target as a release tag: `0.44.0` and `v0.44.0` both
-    become `v0.44.0`."""
+    """An hpm version target as a release tag: `0.49.0` and `v0.49.0` both
+    become `v0.49.0`."""
     return target if target.startswith('v') else f'v{target}'
 
 def _is_absolute_path(path):
